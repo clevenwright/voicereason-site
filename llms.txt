@@ -15,7 +15,7 @@ VoiceReason.AI is made by Pyrigen Incorporated.
 
 ## Plans (per seat)
 
-- Every plan includes the practice call, a live AI coach on the line right after every call, and a written feedback report with the full transcript, emailed after the call once the team member has an email on file. Coaching time uses the same minutes.
+- Every plan includes the practice call, a live AI coach on the same call when the practice part ends, and a written feedback report with the full transcript, emailed after the call once the team member has an email on file. Coaching time uses the same minutes.
 - Starter: $29 per seat per month. 90 minutes a seat each month.
 - Standard: $69 per seat per month. 240 minutes a seat each month.
 - Pro: $129 per seat per month. 480 minutes a seat each month.
