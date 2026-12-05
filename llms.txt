@@ -29,6 +29,7 @@ VoiceReason.AI is made by Pyrigen Incorporated.
 - First interview: free. One practice interview of up to 15 minutes, no card needed, one per phone number and one per email.
 - Job seeker: $14.99 a month for 60 practice minutes. 60 more minutes for $9.
 - Companies, colleges and recruiters: $25 a seat a month, one seat for each person, 120 practice minutes per person each month.
+- Minutes cover the practice interview and the live coaching.
 - Prices are plus tax where it applies.
 
 ## Pages
