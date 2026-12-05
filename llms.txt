@@ -13,7 +13,7 @@ VoiceReason.AI is made by Pyrigen Incorporated.
 - Practice conversations belong to the customer's account. VoiceReason.AI does not use calls to train AI for anyone else, and turns off model training with its providers wherever they allow it.
 - There is nothing to integrate and no CRM to connect. The manager issues codes and sends them out.
 
-## Plans (per seat)
+## Sales Coach plans (per seat)
 
 - Every plan includes the practice call, a live AI coach on the same call when the practice part ends, and a written feedback report with the full transcript, emailed after the call once the team member has an email on file. Coaching time uses the same minutes.
 - Starter: $29 per seat per month. 90 minutes a seat each month.
@@ -23,12 +23,20 @@ VoiceReason.AI is made by Pyrigen Incorporated.
 - One seat is one person who makes practice calls, with one access code. The manager login does not use a seat.
 - Customers can cancel at any time. Canceling stops the next charge, and the plan stays active through the period already paid for.
 
+## Interview Coach plans
+
+- Interview Coach has its own plans, separate from Sales Coach.
+- First interview: free. One practice interview of up to 15 minutes, no card needed, one per phone number and one per email.
+- Job seeker: $14.99 a month for 60 practice minutes. 60 more minutes for $9.
+- Companies, colleges and recruiters: $25 a seat a month, one seat for each person, 120 practice minutes per person each month.
+- Prices are plus tax where it applies.
+
 ## Pages
 
 - [Home](https://www.voicereason.ai/): the two products, Sales Coach and Interview Coach, how every call works, and the plans (the AI coach is on every plan).
 - [Sales Coach](https://www.voicereason.ai/sales-coach.html): AI sales call practice for teams, a real example call and report, plans and frequently asked questions.
 - [Interview Coach](https://www.voicereason.ai/interview-coach.html): job interview practice on a real phone call, built from your resume and the job posting. Your first interview is free (up to 15 minutes). Job seeker plan $14.99 a month for 60 minutes; groups $25 a seat a month with 120 minutes each. Every interview includes the live AI coach.
-- [Pricing](https://www.voicereason.ai/pricing.html): all three plans, what a seat is, shared minutes, and pricing questions.
+- [Pricing](https://www.voicereason.ai/pricing.html): the three Sales Coach plans, what a seat is, shared minutes, and pricing questions.
 - [Use cases](https://www.voicereason.ai/use-cases.html): sales, field and in-home sales, customer service, remote teams and new hires.
 - [Compare](https://www.voicereason.ai/compare.html): VoiceReason.AI vs Hyperbound vs Cold Call Gym.
 - [Recording and consent](https://app.voicereason.ai/privacy#p3): how practice calls are recorded and what callers are told.
