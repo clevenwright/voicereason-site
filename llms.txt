@@ -27,7 +27,7 @@ VoiceReason.AI is made by Pyrigen Incorporated.
 
 - Interview Coach has its own plans, separate from Sales Coach.
 - First interview: free. One practice interview of up to 15 minutes, no card needed, one per phone number and one per email.
-- Job seeker: $14.99 a month for 60 practice minutes. add 60 minutes for $9, one time; extra minutes last one month from the time you buy them.
+- Job seeker: $14.99 a month for 60 practice minutes. Add 60 minutes for $9, one time; extra minutes last one month from the time you buy them.
 - Companies, colleges and recruiters: $25 a seat a month, one seat for each person, 120 practice minutes per person each month.
 - Minutes cover the practice interview and the live coaching.
 - Prices are plus tax where it applies.
