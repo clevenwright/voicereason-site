@@ -1,0 +1,14 @@
+# Carried over one for one from vercel.json for the Cloudflare move (step 1, test address only).
+# Vercel "permanent: true" = 308, "permanent: false" = 307. Same codes here.
+/recording.html   https://app.voicereason.ai/privacy#p3  308
+/recording        https://app.voicereason.ai/privacy#p3  308
+/r/:token         https://app.voicereason.ai/r/:token    307
+/terms            https://app.voicereason.ai/terms       308
+/terms.html       https://app.voicereason.ai/terms       308
+/privacy          https://app.voicereason.ai/privacy     308
+/privacy.html     https://app.voicereason.ai/privacy     308
+/demo             /                                      308
+/demo.html        /                                      308
+/favicon.ico      /assets/favicon.svg                    308
+/how-it-works     /how-it-works.html                     307
+/onboarding       /onboarding.html                       307

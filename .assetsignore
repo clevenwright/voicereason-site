@@ -1,0 +1,12 @@
+# Not served (matches .vercelignore, plus repo and config files)
+.git
+.github
+scripts
+README.md
+vercel.json
+.vercelignore
+.gitignore
+.assetsignore
+wrangler.jsonc
+node_modules
+.wrangler

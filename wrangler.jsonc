@@ -1,0 +1,14 @@
+{
+  // voicereason.ai on Cloudflare Workers static assets. Step 1 of the Vercel move:
+  // served on the workers.dev test address only. No custom domain until Cleven says yes.
+  "name": "voicereason-site",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "preview_urls": true,
+  "assets": {
+    "directory": ".",
+    // Vercel serves files at their exact .html paths (no clean URLs), so keep that.
+    "html_handling": "none",
+    "not_found_handling": "none"
+  }
+}
