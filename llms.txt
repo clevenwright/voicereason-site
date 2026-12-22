@@ -10,7 +10,7 @@ VoiceReason.AI is made by Pyrigen Incorporated.
 - The buyer is software with a synthetic voice, not a person. So is the coach.
 - Practice calls are recorded, and the line says so.
 - The written report covers discovery, qualification, how objections were handled, and whether the call ended with a real next step.
-- Practice conversations belong to the customer's account. VoiceReason.AI does not use calls to train AI for anyone else, and turns off model training with its providers wherever they allow it.
+- Practice conversations belong to the customer's account. VoiceReason.AI does not use calls to train AI for itself or anyone else, and makes a good-faith effort to turn off model training with its providers wherever they allow it; those providers set their own terms.
 - There is nothing to integrate and no CRM to connect. The manager issues codes and sends them out.
 
 ## Sales Coach plans (per seat)
