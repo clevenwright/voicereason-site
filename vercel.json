@@ -59,6 +59,171 @@
       "source": "/onboarding",
       "destination": "/onboarding.html",
       "permanent": false
+    },
+    {
+      "source": "/best-ai-call-practice-tools",
+      "destination": "/best-ai-call-practice-tools.html",
+      "permanent": false
+    },
+    {
+      "source": "/best-ai-mock-interview-tools",
+      "destination": "/best-ai-mock-interview-tools.html",
+      "permanent": false
+    },
+    {
+      "source": "/coach-without-listening-to-every-call",
+      "destination": "/coach-without-listening-to-every-call.html",
+      "permanent": false
+    },
+    {
+      "source": "/compare",
+      "destination": "/compare.html",
+      "permanent": false
+    },
+    {
+      "source": "/final-round-interview-practice",
+      "destination": "/final-round-interview-practice.html",
+      "permanent": false
+    },
+    {
+      "source": "/first-week-plan-new-hires",
+      "destination": "/first-week-plan-new-hires.html",
+      "permanent": false
+    },
+    {
+      "source": "/google-interview-warmup-alternative",
+      "destination": "/google-interview-warmup-alternative.html",
+      "permanent": false
+    },
+    {
+      "source": "/honest-interview-feedback",
+      "destination": "/honest-interview-feedback.html",
+      "permanent": false
+    },
+    {
+      "source": "/how-the-ai-interviewer-uses-your-resume-and-job-posting",
+      "destination": "/how-the-ai-interviewer-uses-your-resume-and-job-posting.html",
+      "permanent": false
+    },
+    {
+      "source": "/interview-coach",
+      "destination": "/interview-coach.html",
+      "permanent": false
+    },
+    {
+      "source": "/interview-tomorrow-practice-tonight",
+      "destination": "/interview-tomorrow-practice-tonight.html",
+      "permanent": false
+    },
+    {
+      "source": "/new-hires-up-to-speed-faster",
+      "destination": "/new-hires-up-to-speed-faster.html",
+      "permanent": false
+    },
+    {
+      "source": "/numbers-that-show-training-is-working",
+      "destination": "/numbers-that-show-training-is-working.html",
+      "permanent": false
+    },
+    {
+      "source": "/owner-time-selling-vs-coaching",
+      "destination": "/owner-time-selling-vs-coaching.html",
+      "permanent": false
+    },
+    {
+      "source": "/part-time-sales-manager-vs-practice-program",
+      "destination": "/part-time-sales-manager-vs-practice-program.html",
+      "permanent": false
+    },
+    {
+      "source": "/phone-mock-interview-practice",
+      "destination": "/phone-mock-interview-practice.html",
+      "permanent": false
+    },
+    {
+      "source": "/practice-before-real-customers",
+      "destination": "/practice-before-real-customers.html",
+      "permanent": false
+    },
+    {
+      "source": "/practice-calls-by-phone-no-laptop",
+      "destination": "/practice-calls-by-phone-no-laptop.html",
+      "permanent": false
+    },
+    {
+      "source": "/practice-out-loud-vs-reading-sample-answers",
+      "destination": "/practice-out-loud-vs-reading-sample-answers.html",
+      "permanent": false
+    },
+    {
+      "source": "/practice-tough-behavioral-interview-questions",
+      "destination": "/practice-tough-behavioral-interview-questions.html",
+      "permanent": false
+    },
+    {
+      "source": "/practice-tough-calls-without-a-manager",
+      "destination": "/practice-tough-calls-without-a-manager.html",
+      "permanent": false
+    },
+    {
+      "source": "/price-objection-practice",
+      "destination": "/price-objection-practice.html",
+      "permanent": false
+    },
+    {
+      "source": "/pricing",
+      "destination": "/pricing.html",
+      "permanent": false
+    },
+    {
+      "source": "/sales-coach",
+      "destination": "/sales-coach.html",
+      "permanent": false
+    },
+    {
+      "source": "/small-team-sales-playbook-outline",
+      "destination": "/small-team-sales-playbook-outline.html",
+      "permanent": false
+    },
+    {
+      "source": "/tighten-tell-me-about-yourself-answer",
+      "destination": "/tighten-tell-me-about-yourself-answer.html",
+      "permanent": false
+    },
+    {
+      "source": "/use-cases",
+      "destination": "/use-cases.html",
+      "permanent": false
+    },
+    {
+      "source": "/voicereason-vs-final-round-ai",
+      "destination": "/voicereason-vs-final-round-ai.html",
+      "permanent": false
+    },
+    {
+      "source": "/voicereason-vs-huru",
+      "destination": "/voicereason-vs-huru.html",
+      "permanent": false
+    },
+    {
+      "source": "/voicereason-vs-interviewcoach-ai",
+      "destination": "/voicereason-vs-interviewcoach-ai.html",
+      "permanent": false
+    },
+    {
+      "source": "/what-happens-on-a-practice-interview-call",
+      "destination": "/what-happens-on-a-practice-interview-call.html",
+      "permanent": false
+    },
+    {
+      "source": "/why-did-you-leave-your-last-job",
+      "destination": "/why-did-you-leave-your-last-job.html",
+      "permanent": false
+    },
+    {
+      "source": "/guides",
+      "destination": "/guides.html",
+      "permanent": false
     }
   ]
 }
