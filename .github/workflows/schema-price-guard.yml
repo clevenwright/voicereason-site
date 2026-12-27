@@ -8,3 +8,4 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 scripts/check_schema_prices.py
+      - run: python3 scripts/check_links.py

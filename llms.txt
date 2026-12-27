@@ -39,6 +39,7 @@ VoiceReason.AI is made by Pyrigen Incorporated.
 - [Interview Coach](https://www.voicereason.ai/interview-coach.html): job interview practice on a real phone call, built from your resume and the job posting. Your first interview is free (up to 15 minutes). Job seeker plan $14.99 a month for 60 minutes; groups $25 a seat a month with 120 minutes each. Every interview includes the live AI coach.
 - [Pricing](https://www.voicereason.ai/pricing.html): the three Sales Coach plans, what a seat is, shared minutes, and pricing questions.
 - [Use cases](https://www.voicereason.ai/use-cases.html): sales, field and in-home sales, customer service, remote teams and new hires.
+- [Guides](https://www.voicereason.ai/guides.html): every guide and comparison page in one list.
 - [Compare](https://www.voicereason.ai/compare.html): VoiceReason.AI vs Hyperbound vs Cold Call Gym.
 - [Recording and consent](https://app.voicereason.ai/privacy#p3): how practice calls are recorded and what callers are told.
 - [Best AI call practice tools for teams who work by phone (our ranking, with sources)](https://www.voicereason.ai/best-ai-call-practice-tools.html)
